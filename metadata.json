@@ -1,0 +1,5 @@
+{
+  "name": "Optymalizator Cięcia Profili",
+  "description": "Aplikacja do optymalizacji cięcia profili (1D cutting stock problem), minimalizująca ilość odpadu.",
+  "requestFramePermissions": []
+}
